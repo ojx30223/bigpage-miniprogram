@@ -1,0 +1,60 @@
+<!-- 加载中占位 -->
+<view wx:if="{{loading}}" class="loading-container">
+  <view class="loading-text">加载中...</view>
+</view>
+
+<!-- 首页内容 -->
+<scroll-view wx:else scroll-y class="page-scroll" bindscrolltolower="onReachBottom">
+  <!-- 轮播图 -->
+  <swiper indicator-dots autoplay circular class="banner-swiper">
+    <block wx:for="{{bannerList}}" wx:key="id">
+      <swiper-item>
+        <view class="banner-img-container">
+          <image 
+            src="{{item.imageUrl}}" 
+            mode="aspectFill"  
+            class="banner-img"
+          ></image>
+        </view>
+      </swiper-item>
+    </block>
+  </swiper>
+
+  <!-- 分类入口 -->
+  <view class="category-container">
+    <block wx:for="{{categoryList}}" wx:key="id">
+      <view class="category-item" bindtap="goToCategory" data-id="{{item.id}}">
+        <image src="{{item.icon}}" class="category-icon" />
+        <text class="category-text">{{item.name}}</text>
+      </view>
+    </block>
+  </view>
+
+  <!-- 推荐列表 -->
+  <view class="recommend-container">
+    <view class="recommend-title">热门推荐</view>
+    <block wx:for="{{recommendList}}" wx:key="id">
+      <view class="recommend-item" bindtap="goToDetail" data-id="{{item.id}}">
+        <image src="{{item.cover}}" class="recommend-cover" mode="aspectFill" />
+        <view class="recommend-info">
+          <text class="recommend-name">{{item.name}}</text>
+          <text class="recommend-desc">{{item.desc}}</text>
+          <text class="recommend-price">¥{{item.price}}</text>
+        </view>
+      </view>
+    </block>
+  </view>
+
+  <!-- 上拉加载更多 -->
+  <view wx:if="{{hasMore}}" class="load-more">
+    <view class="loading-text">加载更多...</view>
+  </view>
+  <view wx:elif="{{!hasMore && recommendList.length > 0}}" class="no-more">没有更多内容了</view>
+</scroll-view>
+
+<!-- 空数据占位 -->
+<view wx:if="{{!loading && recommendList.length === 0}}" class="empty-container">
+  <image src="/images/empty.png" class="empty-img" />
+  <text class="empty-text">暂无推荐数据</text>
+  <button class="empty-btn" bindtap="refreshData">重新加载</button>
+</view>

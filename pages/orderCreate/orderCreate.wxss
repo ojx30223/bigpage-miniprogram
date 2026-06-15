@@ -1,0 +1,4 @@
+.card{background:#fff;padding:20rpx;margin:20rpx;border-radius:10rpx;line-height:60rpx}
+.item{background:#fff;padding:0 20rpx;line-height:80rpx;border-bottom:1rpx solid #eee}
+.pick{line-height:80rpx;padding:0 20rpx;background:#fff}
+button{margin:30rpx}

@@ -1,0 +1,114 @@
+/* 全局容器 */
+.detail-container {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #f5f7fa;
+  padding: 0 0 120rpx 0;
+  box-sizing: border-box;
+}
+
+/* 头部信息栏 */
+.info-header {
+  background-color: #ffffff;
+  padding: 30rpx 24rpx;
+  margin-bottom: 20rpx;
+  border-bottom: 1rpx solid #f0f0f0;
+}
+.name-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16rpx;
+}
+.name {
+  font-size: 36rpx;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+.status-tag {
+  font-size: 22rpx;
+  padding: 6rpx 16rpx;
+  border-radius: 20rpx;
+}
+.status-free {
+  color: #07c160;
+  background-color: #e8f8ef;
+}
+.status-busy {
+  color: #ff7875;
+  background-color: #fff1f0;
+}
+.price-brief {
+  font-size: 28rpx;
+  color: #666666;
+}
+
+/* 报价卡片（核心美化） */
+.price-card {
+  background-color: #ffffff;
+  margin: 0 24rpx;
+  padding: 30rpx 24rpx;
+  border-radius: 16rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.04);
+}
+.price-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16rpx 0;
+  border-bottom: 1rpx solid #f5f5f5;
+}
+.price-item:last-child {
+  border-bottom: none;
+}
+.label {
+  font-size: 30rpx;
+  color: #666666;
+}
+.value {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #f56c6c;
+}
+
+/* 底部操作栏 */
+.bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  padding: 20rpx 24rpx 30rpx;
+  background-color: #ffffff;
+  border-top: 1rpx solid #f0f0f0;
+  gap: 16rpx;
+}
+.chat-btn {
+  flex: 1;
+  height: 88rpx;
+  line-height: 88rpx;
+  background-color: #f8f8f8;
+  color: #333333;
+  border: none;
+  border-radius: 44rpx;
+  font-size: 30rpx;
+  font-weight: 500;
+}
+.order-btn {
+  flex: 1;
+  height: 88rpx;
+  line-height: 88rpx;
+  background-color: #07c160;
+  color: #ffffff;
+  border: none;
+  border-radius: 44rpx;
+  font-size: 30rpx;
+  font-weight: 500;
+}
+/* 按钮点击态优化 */
+.chat-btn:active {
+  background-color: #e8e8e8;
+}
+.order-btn:active {
+  background-color: #06b058;
+}

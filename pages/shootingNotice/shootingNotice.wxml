@@ -1,0 +1,21 @@
+<view class="container">
+  <view class="page-title">拍摄须知</view>
+  <view class="content">
+    <view class="section">
+      <view class="section-title">一、拍摄前准备</view>
+      <view class="section-desc">1. 拍摄前请确认拍摄时间、地点，提前30分钟到达；</view>
+      <view class="section-desc">2. 携带好个人证件及拍摄所需道具；</view>
+      <view class="section-desc">3. 提前沟通拍摄风格，确保摄影师了解您的需求。</view>
+    </view>
+    <view class="section">
+      <view class="section-title">二、拍摄中注意事项</view>
+      <view class="section-desc">1. 遵守摄影师的指导，配合完成拍摄；</view>
+      <view class="section-desc">2. 禁止随意触碰拍摄设备，避免造成损坏；</view>
+    </view>
+    <view class="section">
+      <view class="section-title">三、拍摄后须知</view>
+      <view class="section-desc">1. 拍摄完成后7个工作日内交付成片；</view>
+      <view class="section-desc">2. 成片仅用于个人使用，禁止商用。</view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,52 @@
+<view class="chat-container">
+  <!-- 顶部导航栏 -->
+  <view class="nav-bar">
+    <button class="back-btn" bindtap="goBack">←</button>
+    <view class="nav-title">私信聊价</view>
+    <view class="empty"></view>
+  </view>
+
+  <!-- 摄影师信息卡片 -->
+  <view class="photographer-card">
+
+    <view class="info-wrap">
+      <view class="name">{{photographer.name || '摄影师'}}</view>
+      <view class="desc">
+        <text class="year">{{photographer.year || 0}}年从业</text>
+        <text class="tag">{{photographer.tag || '暂无风格'}}</text>
+      </view>
+      <view class="status {{photographer.status === '空闲' ? 'status-free' : 'status-busy'}}">
+        {{photographer.status === '空闲' ? '可接单' : '暂不接单'}}
+      </view>
+    </view>
+  </view>
+
+  <!-- 聊天内容区域 -->
+  <view class="chat-content">
+    <!-- 消息列表 -->
+    <view class="msg-list" wx:for="{{msgList}}" wx:key="index">
+      <view class="msg-item {{item.type === 'me' ? 'me-msg' : 'other-msg'}}">
+        <image class="msg-avatar" src="{{item.avatar}}" wx:if="{{item.type !== 'me'}}"></image>
+        <view class="msg-bubble">{{item.content}}</view>
+        <image class="msg-avatar" src="/images/default.png" wx:if="{{item.type === 'me'}}"></image>
+      </view>
+    </view>
+    
+    <!-- 空状态 -->
+    <view class="empty-tips" wx:if="{{msgList.length === 0}}">
+      <text class="tips-text">还没有聊天记录，开始聊聊吧～</text>
+    </view>
+  </view>
+
+  <!-- 输入框区域（核心：删除所有行内注释，保证语法正确） -->
+  <view class="input-wrap">
+    <input 
+      class="msg-input" 
+      placeholder="输入私信内容..." 
+      bindinput="inputMsg" 
+      value="{{inputValue}}"
+      focus="{{isFocus}}"
+    />
+    <button class="send-btn" bindtap="sendMsg">发送</button>
+  </view>
+</view>

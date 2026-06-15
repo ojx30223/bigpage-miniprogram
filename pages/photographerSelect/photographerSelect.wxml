@@ -1,0 +1,19 @@
+<view class="select-container">
+  <view class="title">选择摄影师</view>
+  <scroll-view class="list" scroll-y>
+    <block wx:for="{{photographerList}}" wx:key="id">
+      <view 
+        class="photographer-item" 
+        bindtap="choosePhotographer" 
+        data-id="{{item.id}}"
+        data-name="{{item.name}}"
+      >
+        <image src="{{item.avatar}}" class="avatar"></image>
+        <view class="info">
+          <view class="name">{{item.name}}</view>
+          <view class="desc">{{item.desc}}</view>
+        </view>
+      </view>
+    </block>
+  </scroll-view>
+</view>

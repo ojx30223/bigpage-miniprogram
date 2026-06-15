@@ -1,0 +1,69 @@
+<view class="page">
+  <!-- Tab 栏 -->
+  <view class="tab">
+    <view 
+      wx:for="{{tabs}}" 
+      wx:key="key" 
+      class="tab-item {{activeTab === item.key ? 'active' : ''}}"
+      data-key="{{item.key}}"
+      bindtap="onTabClick"
+    >
+      {{item.label}}
+    </view>
+  </view>
+
+  <!-- 城市搜索 + 选择器（仅当 activeTab = city 时显示） -->
+  <view wx:if="{{activeTab === 'city'}}" class="picker-wrap">
+    <input class="search-input" placeholder="搜索城市" value="{{searchCity}}" bindinput="onSearchCity" />
+    <picker 
+      mode="selector" 
+      range="{{showCityList}}" 
+      value="{{cityIndex}}" 
+      bindchange="onCityChange"
+    >
+      <view class="picker-text">
+        选择城市：{{showCityList[cityIndex] || '请选择'}}
+      </view>
+    </picker>
+  </view>
+
+  <!-- 摄影师选择器（仅当 activeTab = photographer 时显示） -->
+  <view wx:if="{{activeTab === 'photographer'}}" class="picker-wrap">
+    <picker 
+      mode="selector" 
+      range="{{photographerList}}" 
+      value="{{photographerIndex}}" 
+      bindchange="onPhotographerChange"
+    >
+      <view class="picker-text">
+        选择摄影师：{{photographerList[photographerIndex]}}
+      </view>
+    </picker>
+  </view>
+
+  <!-- 瀑布流列表 -->
+  <view class="waterfall">
+    <view 
+      class="item" 
+      wx:for="{{gallery}}" 
+      wx:key="index"
+    >
+      <!-- 图片点击预览 -->
+      <image 
+        src="{{item.img}}" 
+        mode="widthFix" 
+        data-src="{{item.img}}"
+        data-uid="{{item.uid}}"
+        bindtap="previewImage"
+      ></image>
+      <!-- 人名点击进入聊天 -->
+      <view 
+        class="tip" 
+        data-id="{{item.uid}}"
+        bindtap="goChat"
+      >
+        {{item.name}} · {{item.city}}
+      </view>
+    </view>
+  </view>
+</view>

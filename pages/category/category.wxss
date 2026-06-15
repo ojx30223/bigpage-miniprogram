@@ -1,0 +1,58 @@
+.cate-header {
+  padding: 20rpx;
+  background: #fff;
+  border-bottom: 1rpx solid #eee;
+}
+.cate-name {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+}
+.cate-list {
+  padding: 20rpx;
+  background: #f5f5f5;
+}
+.cate-item {
+  display: flex;
+  padding: 15rpx;
+  background: #fff;
+  border-radius: 8rpx;
+  margin-bottom: 15rpx;
+}
+.cate-cover {
+  width: 140rpx;
+  height: 140rpx;
+  border-radius: 8rpx;
+  margin-right: 15rpx;
+}
+.cate-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.cate-title {
+  font-size: 28rpx;
+  color: #333;
+  font-weight: 500;
+}
+.cate-desc {
+  font-size: 24rpx;
+  color: #999;
+  margin: 5rpx 0;
+}
+.cate-price {
+  font-size: 26rpx;
+  color: #ff5c00;
+  font-weight: bold;
+}
+.empty-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 50vh;
+}
+.empty-text {
+  font-size: 28rpx;
+  color: #999;
+}

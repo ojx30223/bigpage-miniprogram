@@ -1,0 +1,77 @@
+/* pages/photographerRegister/photographerRegister.wxss */.form {
+  padding: 30rpx;
+}
+.form-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30rpx;
+  border-bottom: 1rpx solid #eee;
+  padding-bottom: 10rpx;
+}
+.form-item label {
+  width: 150rpx;
+  font-size: 28rpx;
+}
+.form-item input {
+  flex: 1;
+  font-size: 28rpx;
+}
+button {
+  margin-top: 50rpx;
+}
+.form {
+  padding: 30rpx;
+}
+.form-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 30rpx;
+  border-bottom: 1rpx solid #eee;
+  padding-bottom: 10rpx;
+}
+.form-item label {
+  width: 150rpx;
+  font-size: 28rpx;
+  padding-top: 10rpx;
+}
+.form-item input {
+  flex: 1;
+  font-size: 28rpx;
+}
+/* 上传样式 */
+.form-item.upload {
+  flex-direction: column;
+  align-items: flex-start;
+  border: none;
+}
+.form-item.upload button {
+  margin: 10rpx 0;
+  width: 200rpx;
+}
+.work-preview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10rpx;
+  margin-top: 10rpx;
+}
+.work-preview image {
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 8rpx;
+}
+.delete-btn {
+  position: relative;
+  top: -10rpx;
+  right: 10rpx;
+  width: 30rpx;
+  height: 30rpx;
+  background: #ff4444;
+  color: #fff;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 30rpx;
+  font-size: 24rpx;
+}
+button {
+  margin-top: 50rpx;
+}

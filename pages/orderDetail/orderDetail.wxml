@@ -1,0 +1,16 @@
+<view class="status">
+  <text wx:if="{{s==0}}">待沟通</text>
+  <text wx:if="{{s==1}}">待付定金</text>
+  <text wx:if="{{s==2}}">待拍摄</text>
+  <text wx:if="{{s==3}}">已完成</text>
+  <text wx:if="{{s==4}}">已取消</text>
+</view>
+
+<view class="info">
+  <view>摄影师：阿凯</view>
+  <view>拍摄：上海</view>
+  <view>定金：90元</view>
+</view>
+
+<button bindtap="goChat">联系摄影师</button>
+<button wx:if="{{s!=4}}" bindtap="cancel">取消订单</button>

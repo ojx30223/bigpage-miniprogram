@@ -1,0 +1,121 @@
+.user {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 30rpx;
+  background: #ff5c00;
+  color: #fff;
+}
+
+.avatar-btn {
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 50%;
+  padding: 0;
+  margin-right: 20rpx;
+  background: rgba(255,255,255,0.2);
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar {
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 50%;
+}
+
+.empty-avatar {
+  font-size: 24rpx;
+  color: #fff;
+}
+
+.user-info {
+  flex: 1;
+}
+
+.nickname-input {
+  font-size: 32rpx;
+  font-weight: bold;
+  background: transparent;
+  border: none;
+  color: #fff;
+  width: auto;
+}
+
+.coupon {
+  font-size: 28rpx;
+  /* 新增：优惠券可点击样式 */
+  cursor: pointer;
+}
+
+.order-tab {
+  display: flex;
+  justify-content: space-around;
+  padding: 30rpx 0;
+  background: #fff;
+}
+
+/* 新增：订单tab点击样式 */
+.order-tab view {
+  padding: 10rpx;
+  border-bottom: 2rpx solid transparent;
+}
+.order-tab view:active {
+  color: #ff5c00;
+  border-bottom: 2rpx solid #ff5c00;
+}
+
+.title {
+  padding: 20rpx;
+  background: #f5f5f5;
+  font-weight: bold;
+}
+
+.like {
+  padding: 20rpx;
+  white-space: nowrap;
+  background: #fff;
+}
+
+/* 优化收藏图片样式，增加点击反馈 */
+.collect-img {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 50%;
+  margin: 0 10rpx;
+  /* 新增：点击缩放效果 */
+  transition: transform 0.2s;
+}
+.collect-img:active {
+  transform: scale(0.95);
+}
+
+.item {
+  padding: 30rpx;
+  background: #fff;
+  border-bottom: 1rpx solid #eee;
+  /* 新增：item点击样式 */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+/* 新增：item右侧箭头（可选） */
+.item::after {
+  content: "";
+  width: 12rpx;
+  height: 12rpx;
+  border-top: 2rpx solid #ccc;
+  border-right: 2rpx solid #ccc;
+  transform: rotate(45deg);
+  margin-left: 10rpx;
+}
+/* 取消摄影师入口的箭头（可选） */
+.item:last-child::after {
+  display: none;
+}
+/* 新增：item点击反馈 */
+.item:active {
+  background: #f5f5f5;
+}

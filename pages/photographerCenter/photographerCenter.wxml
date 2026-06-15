@@ -1,0 +1,48 @@
+<view class="container">
+  <!-- 状态切换模块（修复后单选互斥） -->
+  <view class="status-card">
+    <view class="title">我的接单状态</view>
+    <radio-group bindchange="changeStatus">
+      <view class="radio-group">
+        <label class="radio-item">
+          <radio value="空闲" checked="{{info.status === '空闲'}}"/>
+          <text>空闲（可接单）</text>
+        </label>
+        <label class="radio-item">
+          <radio value="忙碌" checked="{{info.status === '忙碌'}}"/>
+          <text>忙碌（暂不接单）</text>
+        </label>
+      </view>
+    </radio-group>
+  </view>
+
+  <!-- 摄影师信息修改模块 -->
+  <view class="title">我的摄影师信息</view>
+  
+  <!-- 小时单价修改 -->
+  <view class="form-item">
+    <label>小时单价（元）</label>
+    <input type="number" value="{{info.price}}" bindinput="setPrice" />
+  </view>
+  
+  <!-- 半天套餐价修改 -->
+  <view class="form-item">
+    <label>半天套餐价（元）</label>
+    <input type="number" value="{{info.half}}" bindinput="setHalfPrice" />
+  </view>
+
+  <!-- 作品上传模块 -->
+  <view class="upload-title">作品上传</view>
+  <view class="upload-area">
+    <button bindtap="chooseWorkImage">选择图片上传</button>
+    <view class="work-list">
+      <view class="work-item" wx:for="{{tempImages}}" wx:key="index">
+        <image src="{{item}}" mode="widthFix"></image>
+        <view class="delete-btn" bindtap="deleteWorkImage" data-index="{{index}}">×</view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 保存按钮 -->
+  <button type="primary" bindtap="saveInfo" class="save-btn">保存信息</button>
+</view>

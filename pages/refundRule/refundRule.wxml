@@ -1,0 +1,33 @@
+<view class="container">
+  <view class="page-title">退款规则</view>
+  <view class="content">
+    <view class="section">
+      <view class="section-title">一、退款申请条件</view>
+      <view class="section-desc">1. 未开始拍摄的订单，可申请全额退款；</view>
+      <view class="section-desc">2. 拍摄前24小时取消，退款80%；</view>
+      <view class="section-desc">3. 拍摄前12小时取消，退款50%；</view>
+      <view class="section-desc">4. 拍摄开始后，不支持退款。</view>
+    </view>
+
+    <view class="section">
+      <view class="section-title">二、特殊情况退款</view>
+      <view class="section-desc">1. 因天气、自然灾害等不可抗力无法拍摄，全额退款；</view>
+      <view class="section-desc">2. 摄影师单方面取消拍摄，用户可获100%退款+额外补偿；</view>
+      <view class="section-desc">3. 平台系统错误导致订单异常，立即全额退款。</view>
+    </view>
+
+    <view class="section">
+      <view class="section-title">三、退款处理时效</view>
+      <view class="section-desc">1. 退款申请将在1-3个工作日内审核；</view>
+      <view class="section-desc">2. 审核通过后，原路退回支付账户；</view>
+      <view class="section-desc">3. 到账时间根据支付渠道不同，一般1-7日。</view>
+    </view>
+
+    <view class="section">
+      <view class="section-title">四、不予退款的情况</view>
+      <view class="section-desc">1. 已完成拍摄服务；</view>
+      <view class="section-desc">2. 因用户个人原因迟到、缺席；</view>
+      <view class="section-desc">3. 已领取成片且无质量问题的订单。</view>
+    </view>
+  </view>
+</view>

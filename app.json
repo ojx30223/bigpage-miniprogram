@@ -1,0 +1,51 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/photographer/photographer",
+    "pages/gallery/gallery",
+    "pages/mine/mine",
+    "pages/chat/chat",
+    "pages/photoDetail/photoDetail",
+    "pages/orderCreate/orderCreate",
+    "pages/orderDetail/orderDetail",
+    "pages/photographerRegister/photographerRegister",
+    "pages/photographerCenter/photographerCenter",
+    "pages/shootingNotice/shootingNotice",
+    "pages/refundRule/refundRule",
+    "pages/collectDetail/collectDetail",
+    "pages/coupon/coupon",
+    "pages/photographerSelect/photographerSelect",
+    "pages/category/category"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#ff5c00",
+    "navigationBarTitleText": "自助旅拍",
+    "navigationBarTextStyle": "white"
+  },
+  "tabBar": {
+    "color": "#666",
+    "selectedColor": "#ff5c00",
+    "borderStyle": "black",
+    "backgroundColor": "#fff",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/photographer/photographer",
+        "text": "摄影师"
+      },
+      {
+        "pagePath": "pages/gallery/gallery",
+        "text": "作品"
+      },
+      {
+        "pagePath": "pages/mine/mine",
+        "text": "我的"
+      }
+    ]
+  },
+  "sitemapLocation": "sitemap.json"
+}

@@ -1,0 +1,19 @@
+<view class="cate-header">
+  <text class="cate-name">{{cateName}}</text>
+</view>
+<view class="cate-list">
+  <block wx:for="{{list}}" wx:key="id">
+    <view class="cate-item" bindtap="goToDetail" data-id="{{item.id}}">
+      <image src="{{item.cover}}" class="cate-cover" mode="aspectFill" />
+      <view class="cate-info">
+        <text class="cate-title">{{item.name}}</text>
+        <text class="cate-desc">{{item.desc}}</text>
+        <text class="cate-price">¥{{item.price}}</text>
+      </view>
+    </view>
+  </block>
+</view>
+<!-- 空数据 -->
+<view wx:if="{{list.length === 0}}" class="empty-container">
+  <text class="empty-text">暂无{{cateName}}相关内容</text>
+</view>

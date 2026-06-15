@@ -1,0 +1,45 @@
+<view class="user">
+  <button class="avatar-btn" open-type="chooseAvatar" bind:chooseavatar="onChooseAvatar">
+    <image wx:if="{{userInfo.avatarUrl}}" src="{{userInfo.avatarUrl}}" class="avatar"></image>
+    <view wx:else class="empty-avatar">头像</view>
+  </button>
+  <view class="user-info">
+    <input type="nickname" class="nickname-input" value="{{userInfo.nickName}}" bindinput="onNicknameInput" placeholder="点击填写昵称" />
+  </view>
+  <view class="coupon" bindtap="goCoupon">优惠券 ></view>
+</view>
+
+<view class="order-tab">
+  <view bindtap="goOrder" data-status="0">待沟通</view>
+  <view bindtap="goOrder" data-status="1">待付定金</view>
+  <view bindtap="goOrder" data-status="2">待拍摄</view>
+  <view bindtap="goOrder" data-status="3">已完成</view>
+  <view bindtap="goOrder" data-status="4">已取消</view>
+</view>
+
+<view class="title">我的收藏</view>
+<scroll-view scroll-x class="like">
+  <block wx:for="{{collectList}}" wx:key="id">
+    <image 
+      src="{{item.imgUrl}}" 
+      class="collect-img"
+      bindtap="goCollectDetail"
+      data-id="{{item.id}}"
+    ></image>
+  </block>
+</scroll-view>
+
+<view class="item" bindtap="goChat">聊天记录</view>
+<view class="item" bindtap="goShootingNotice">拍摄须知</view>
+<view class="item" bindtap="goRefundRule">退款规则</view>
+<view class="item" bindtap="goContactService">联系客服</view>
+
+<!-- 摄影师相关入口 -->
+<view wx:if="{{isPhotographer}}" class="item" bindtap="goPhotographerCenter">
+  摄影师中心
+</view>
+<view wx:else class="item" bindtap="goPhotographerRegister">
+  成为摄影师
+</view>
+
+<!-- 新增：优惠券页面跳转（补充） -->

@@ -1,0 +1,11 @@
+<view class="card">
+  <view>摄影师：{{name}}</view>
+  <view>协商总价：{{price}}元</view>
+  <view>定金（30%）：{{deposit}}元</view>
+</view>
+
+<view class="item"><input placeholder="拍摄地点" bindinput="setAddr"/></view>
+<view class="item"><input placeholder="拍摄时长" bindinput="setTime"/></view>
+<picker mode="date" bindchange="setDate"><view class="pick">选择日期</view></picker>
+
+<button type="primary" bindtap="submit">提交订单支付定金</button>

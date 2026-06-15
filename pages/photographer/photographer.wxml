@@ -1,0 +1,33 @@
+<!-- 新增：状态筛选导航栏 -->
+<view class="status-nav">
+  <button 
+    wx:for="{{statusNavList}}" 
+    wx:key="key"
+    class="nav-btn {{activeStatus === item.key ? 'active' : ''}}"
+    bindtap="switchStatus"
+    data-key="{{item.key}}"
+  >
+    {{item.label}}
+  </button>
+</view>
+
+
+
+<!-- 原有摄影师卡片列表：保留，仅适配状态筛选 -->
+<view class="card" wx:for="{{filteredList}}" wx:key="id">
+  <view class="imgs">
+    <image src="{{item.p1}}"></image>
+    <image src="{{item.p2}}"></image>
+    <image src="{{item.p3}}"></image>
+  </view>
+  <view class="info">
+    <view class="name">{{item.name}} | {{item.year}}年</view>
+    <view class="tag">{{item.tag}}</view>
+    <view class="price">{{item.price}}/小时 · 半天{{item.half}}</view>
+    <view class="status">★{{item.star}} · {{item.status}}</view>
+  </view>
+  <view class="card-btns">
+    <button class="gray" bindtap="goChat" data-id="{{item.id}}">私信聊价</button>
+    <button class="orange" bindtap="goDetail" data-id="{{item.id}}">立即下单</button>
+  </view>
+</view>
